@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+
+<html lang="hi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aarogya Saathi - Voice Symptom Checker</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#2d6c50",
+              "background-light": "#f6f7f7",
+              "background-dark": "#151d19",
+            },
+            fontFamily: {
+              "display": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .ripple-1 { border: 1px solid rgba(255, 255, 255, 0.1); width: 160px; height: 160px; }
+        .ripple-2 { border: 1px solid rgba(255, 255, 255, 0.05); width: 220px; height: 220px; }
+        .ripple-3 { border: 1px solid rgba(255, 255, 255, 0.02); width: 280px; height: 280px; }
+        
+        .wave-bar {
+            width: 4px;
+            background-color: #fff;
+            border-radius: 2px;
+            margin: 0 2px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-primary text-slate-100 min-h-screen flex flex-col overflow-hidden">
+<!-- Immersive Header -->
+<header class="flex items-center justify-between p-6 z-10">
+<button class="size-10 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/20 transition-colors">
+<span class="material-symbols-outlined text-white">arrow_back</span>
+</button>
+<h1 class="text-xl font-bold tracking-tight text-white">Doctor Saathi</h1>
+<div class="size-10 flex items-center justify-center">
+<span class="material-symbols-outlined text-white/50">info</span>
+</div>
+</header>
+<!-- Language Chips -->
+<div class="flex gap-3 px-6 py-2 overflow-x-auto no-scrollbar scroll-smooth">
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white px-5 shadow-lg">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+<p class="text-primary text-sm font-bold leading-normal">Hindi</p>
+</div>
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white/10 px-5 border border-white/10">
+<p class="text-white/80 text-sm font-medium leading-normal">Tamil</p>
+</div>
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white/10 px-5 border border-white/10">
+<p class="text-white/80 text-sm font-medium leading-normal">Kannada</p>
+</div>
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white/10 px-5 border border-white/10">
+<p class="text-white/80 text-sm font-medium leading-normal">Bengali</p>
+</div>
+</div>
+<!-- Conversational Feed -->
+<main class="flex-1 flex flex-col px-6 pt-8 space-y-6 overflow-y-auto pb-40">
+<!-- AI Bubble -->
+<div class="flex items-start gap-3">
+<div class="bg-white/20 aspect-square rounded-full w-10 flex items-center justify-center shrink-0 border border-white/10">
+<span class="material-symbols-outlined text-white text-xl">smart_toy</span>
+</div>
+<div class="flex flex-col gap-1 items-start">
+<p class="text-white/60 text-xs font-semibold ml-1 uppercase tracking-wider">Aarogya Saathi</p>
+<div class="bg-white/15 backdrop-blur-md rounded-xl rounded-tl-none px-5 py-3 border border-white/10 shadow-xl max-w-[85%]">
+<p class="text-lg leading-relaxed text-white">नमस्ते, मैं आपकी कैसे सहायता कर सकता हूँ?</p>
+</div>
+</div>
+</div>
+<!-- User Bubble -->
+<div class="flex items-start gap-3 justify-end">
+<div class="flex flex-col gap-1 items-end">
+<p class="text-white/60 text-xs font-semibold mr-1 uppercase tracking-wider">You</p>
+<div class="bg-white text-primary rounded-xl rounded-tr-none px-5 py-3 shadow-2xl max-w-[85%]">
+<p class="text-lg font-medium leading-relaxed">मुझे दो दिनों से सिरदर्द है।</p>
+</div>
+</div>
+<div class="bg-white aspect-square rounded-full w-10 flex items-center justify-center shrink-0 shadow-lg">
+<span class="material-symbols-outlined text-primary text-xl">person</span>
+</div>
+</div>
+</main>
+<!-- Central Interaction Hub -->
+<div class="fixed bottom-0 left-0 w-full bg-gradient-to-t from-background-dark/80 via-primary/95 to-transparent pt-20 pb-12 flex flex-col items-center">
+<!-- Ripple Rings & Mic Button -->
+<div class="relative flex items-center justify-center mb-8">
+<div class="absolute rounded-full ripple-3"></div>
+<div class="absolute rounded-full ripple-2"></div>
+<div class="absolute rounded-full ripple-1"></div>
+<button class="relative z-10 size-24 rounded-full bg-white text-primary flex items-center justify-center shadow-[0_0_50px_rgba(255,255,255,0.3)] hover:scale-105 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-4xl font-bold">mic</span>
+</button>
+</div>
+<!-- Status & Sound Wave -->
+<div class="text-center space-y-4">
+<p class="text-white/70 font-medium tracking-wide animate-pulse">बोलिए, हम सुन रहे हैं...</p>
+<div class="flex items-center justify-center h-12">
+<div class="wave-bar h-4 opacity-40"></div>
+<div class="wave-bar h-8 opacity-60"></div>
+<div class="wave-bar h-12 opacity-80"></div>
+<div class="wave-bar h-6 opacity-50"></div>
+<div class="wave-bar h-10 opacity-70"></div>
+<div class="wave-bar h-4 opacity-40"></div>
+<div class="wave-bar h-8 opacity-60"></div>
+<div class="wave-bar h-12 opacity-90"></div>
+<div class="wave-bar h-10 opacity-70"></div>
+<div class="wave-bar h-6 opacity-50"></div>
+<div class="wave-bar h-4 opacity-40"></div>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation Mock -->
+<nav class="fixed bottom-0 w-full px-6 py-4 flex justify-between items-center bg-background-dark/20 backdrop-blur-xl border-t border-white/5 pointer-events-none">
+<div class="flex-1 flex flex-col items-center opacity-50">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-bold mt-1">HOME</span>
+</div>
+<div class="flex-1 flex flex-col items-center text-white">
+<span class="material-symbols-outlined fill-1">voice_selection</span>
+<span class="text-[10px] font-bold mt-1">CHECKUP</span>
+</div>
+<div class="flex-1 flex flex-col items-center opacity-50">
+<span class="material-symbols-outlined">history</span>
+<span class="text-[10px] font-bold mt-1">RECORDS</span>
+</div>
+<div class="flex-1 flex flex-col items-center opacity-50">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="text-[10px] font-bold mt-1">PROFILE</span>
+</div>
+</nav>
+<!-- Visual Polish: Abstract Gradient Layer -->
+<div class="fixed inset-0 pointer-events-none opacity-30 mix-blend-soft-light" style="background: radial-gradient(circle at 50% 100%, #ffffff 0%, transparent 60%);">
+</div>
+</body></html>

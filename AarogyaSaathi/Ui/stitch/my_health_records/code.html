@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aarogya Saathi - My Health Records</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2d6c50",
+                        "background-light": "#f6f7f7",
+                        "background-dark": "#151d19",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+        .filled-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Header Section -->
+<header class="px-6 pt-8 pb-4 bg-background-light dark:bg-background-dark sticky top-0 z-10">
+<div class="flex items-center justify-between mb-6">
+<div class="flex items-center gap-3">
+<div class="bg-primary/10 p-2 rounded-lg">
+<span class="material-symbols-outlined text-primary text-3xl">medical_services</span>
+</div>
+<h1 class="text-2xl font-bold tracking-tight text-primary">Aarogya Saathi</h1>
+</div>
+<button class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+</div>
+<!-- Talk to Search Bar - Large for accessibility -->
+<div class="relative group">
+<div class="flex items-center w-full bg-white dark:bg-slate-800 rounded-xl shadow-sm border-2 border-primary/20 p-1">
+<div class="flex-1 flex items-center px-4 py-3 gap-3">
+<span class="material-symbols-outlined text-slate-400">search</span>
+<input class="w-full bg-transparent border-none focus:ring-0 text-lg placeholder:text-slate-400" placeholder="Search your records..." type="text"/>
+</div>
+<button class="bg-primary text-white flex items-center gap-2 px-6 py-3 rounded-lg shadow-lg active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-2xl">mic</span>
+<span class="font-bold text-lg hidden sm:block">Talk to Search</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 px-6 pb-24 overflow-y-auto">
+<!-- Quick Filters -->
+<div class="flex gap-3 overflow-x-auto py-4 no-scrollbar">
+<button class="flex shrink-0 items-center gap-2 px-5 py-3 rounded-full bg-primary text-white font-semibold">
+<span class="material-symbols-outlined text-xl">grid_view</span>
+<span>All</span>
+</button>
+<button class="flex shrink-0 items-center gap-2 px-5 py-3 rounded-full bg-primary/10 text-primary font-semibold">
+<span class="material-symbols-outlined text-xl">description</span>
+<span>Prescriptions</span>
+</button>
+<button class="flex shrink-0 items-center gap-2 px-5 py-3 rounded-full bg-primary/10 text-primary font-semibold">
+<span class="material-symbols-outlined text-xl">biotech</span>
+<span>Lab Reports</span>
+</button>
+<button class="flex shrink-0 items-center gap-2 px-5 py-3 rounded-full bg-primary/10 text-primary font-semibold">
+<span class="material-symbols-outlined text-xl">rebase_edit</span>
+<span>Summaries</span>
+</button>
+</div>
+<h2 class="text-xl font-bold mt-6 mb-4 px-1">Recent Documents</h2>
+<!-- Record Cards List -->
+<div class="space-y-4">
+<!-- Prescription Card -->
+<div class="bg-white dark:bg-slate-800 p-5 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700 flex items-start gap-5 hover:border-primary/30 transition-colors cursor-pointer">
+<div class="w-16 h-16 shrink-0 bg-green-50 dark:bg-green-900/20 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-4xl">description</span>
+</div>
+<div class="flex-1">
+<h3 class="text-xl font-bold leading-tight">Prescription - Dr. Verma</h3>
+<p class="text-slate-500 dark:text-slate-400 mt-1 font-medium">City General Hospital</p>
+<div class="flex items-center gap-2 mt-3 text-primary bg-primary/5 w-fit px-3 py-1 rounded-full text-sm font-bold">
+<span class="material-symbols-outlined text-sm">calendar_today</span>
+                        Oct 12, 2023
+                    </div>
+</div>
+<div class="self-center">
+<span class="material-symbols-outlined text-slate-300">chevron_right</span>
+</div>
+</div>
+<!-- Lab Report Card -->
+<div class="bg-white dark:bg-slate-800 p-5 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700 flex items-start gap-5 hover:border-primary/30 transition-colors cursor-pointer">
+<div class="w-16 h-16 shrink-0 bg-blue-50 dark:bg-blue-900/20 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-blue-600 dark:text-blue-400 text-4xl">biotech</span>
+</div>
+<div class="flex-1">
+<h3 class="text-xl font-bold leading-tight">Blood Test Report</h3>
+<p class="text-slate-500 dark:text-slate-400 mt-1 font-medium">Metro Diagnostics Center</p>
+<div class="flex items-center gap-2 mt-3 text-primary bg-primary/5 w-fit px-3 py-1 rounded-full text-sm font-bold">
+<span class="material-symbols-outlined text-sm">calendar_today</span>
+                        Sept 20, 2023
+                    </div>
+</div>
+<div class="self-center">
+<span class="material-symbols-outlined text-slate-300">chevron_right</span>
+</div>
+</div>
+<!-- Discharge Summary Card -->
+<div class="bg-white dark:bg-slate-800 p-5 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700 flex items-start gap-5 hover:border-primary/30 transition-colors cursor-pointer">
+<div class="w-16 h-16 shrink-0 bg-orange-50 dark:bg-orange-900/20 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-orange-600 dark:text-orange-400 text-4xl">article</span>
+</div>
+<div class="flex-1">
+<h3 class="text-xl font-bold leading-tight">Discharge Summary</h3>
+<p class="text-slate-500 dark:text-slate-400 mt-1 font-medium">District Health Clinic</p>
+<div class="flex items-center gap-2 mt-3 text-primary bg-primary/5 w-fit px-3 py-1 rounded-full text-sm font-bold">
+<span class="material-symbols-outlined text-sm">calendar_today</span>
+                        Aug 05, 2023
+                    </div>
+</div>
+<div class="self-center">
+<span class="material-symbols-outlined text-slate-300">chevron_right</span>
+</div>
+</div>
+<!-- Another Prescription Card -->
+<div class="bg-white dark:bg-slate-800 p-5 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700 flex items-start gap-5 hover:border-primary/30 transition-colors cursor-pointer">
+<div class="w-16 h-16 shrink-0 bg-green-50 dark:bg-green-900/20 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-4xl">description</span>
+</div>
+<div class="flex-1">
+<h3 class="text-xl font-bold leading-tight">Eye Checkup - Dr. Rao</h3>
+<p class="text-slate-500 dark:text-slate-400 mt-1 font-medium">SightCare Eye Hospital</p>
+<div class="flex items-center gap-2 mt-3 text-primary bg-primary/5 w-fit px-3 py-1 rounded-full text-sm font-bold">
+<span class="material-symbols-outlined text-sm">calendar_today</span>
+                        July 28, 2023
+                    </div>
+</div>
+<div class="self-center">
+<span class="material-symbols-outlined text-slate-300">chevron_right</span>
+</div>
+</div>
+</div>
+<!-- Add Button -->
+<div class="mt-8 flex justify-center pb-8">
+<button class="flex flex-col items-center gap-3 group">
+<div class="w-20 h-20 rounded-full bg-primary shadow-xl flex items-center justify-center text-white active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-4xl">add_a_photo</span>
+</div>
+<span class="font-bold text-primary text-lg">Add New Record</span>
+</button>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800 px-2 py-3 shadow-[0_-4px_20px_-10px_rgba(0,0,0,0.1)]">
+<div class="flex justify-around items-end">
+<a class="flex flex-col items-center gap-1 text-slate-400 group" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary group" href="#">
+<span class="material-symbols-outlined filled-icon">folder_shared</span>
+<span class="text-xs font-bold">Records</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 group" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<span class="text-xs font-medium">Health</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 group" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-xs font-medium">Profile</span>
+</a>
+</div>
+</nav>
+<!-- Floating Tooltip for Voice Search Assist -->
+<div class="fixed bottom-24 right-6 pointer-events-none">
+<div class="bg-primary text-white px-4 py-2 rounded-lg shadow-lg relative flex items-center gap-2 animate-bounce">
+<span class="material-symbols-outlined text-sm">lightbulb</span>
+<span class="text-sm font-bold">Try "Show my last lab report"</span>
+<div class="absolute -bottom-2 right-6 w-4 h-4 bg-primary rotate-45"></div>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Emergency Help - Aarogya Saathi</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2d6c50",
+                        "background-light": "#f6f7f7",
+                        "background-dark": "#151d19",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .fill-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+        /* Custom subtle gradient for the emergency header */
+        .emergency-header {
+            background: linear-gradient(135deg, #fee2e2 0%, #fecaca 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Header Section -->
+<header class="emergency-header dark:bg-red-950/30 px-6 pt-12 pb-8 rounded-b-xl shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-white/50 dark:bg-black/20">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-xl font-bold text-red-900 dark:text-red-100">Emergency Help</h1>
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-white/50 dark:bg-black/20">
+<span class="material-symbols-outlined">translate</span>
+</button>
+</div>
+<div class="text-center">
+<p class="text-red-800 dark:text-red-200 font-medium text-lg mb-1">आपातकालीन सहायता के लिए</p>
+<p class="text-red-700/70 dark:text-red-300/70 text-sm italic">Press the button below for immediate help</p>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-6 py-8 flex flex-col items-center">
+<!-- SOS Button Section -->
+<div class="flex flex-col items-center mb-10">
+<div class="relative group">
+<!-- Decorative Outer Ring -->
+<div class="absolute -inset-4 bg-red-500/20 rounded-full blur-xl"></div>
+<!-- Main SOS Button -->
+<button class="relative w-40 h-40 rounded-full bg-red-600 hover:bg-red-700 active:scale-95 transition-all shadow-2xl flex flex-col items-center justify-center border-8 border-red-100 dark:border-red-900/50">
+<span class="material-symbols-outlined text-white text-6xl mb-1 fill-icon">sos</span>
+<span class="text-white font-black text-2xl tracking-widest">SOS</span>
+</button>
+</div>
+<p class="mt-6 text-slate-500 dark:text-slate-400 font-medium flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">touch_app</span>
+                Hold 2 seconds to trigger
+            </p>
+</div>
+<!-- Quick Contacts Section -->
+<div class="w-full max-w-md space-y-4 mb-8">
+<div class="flex items-center justify-between mb-2">
+<h3 class="text-sm font-bold uppercase tracking-wider text-slate-400">Quick Call Contacts</h3>
+<span class="text-xs font-medium text-primary bg-primary/10 px-2 py-1 rounded-full">Trusted Contacts</span>
+</div>
+<!-- Contact Card: Ramesh -->
+<div class="flex items-center justify-between p-4 bg-white dark:bg-slate-800/50 rounded-lg shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary font-bold text-lg">R</div>
+<div>
+<p class="font-bold text-slate-900 dark:text-white">Ramesh</p>
+<p class="text-sm text-slate-500">Husband</p>
+</div>
+</div>
+<button class="w-14 h-14 rounded-full bg-primary text-white flex items-center justify-center shadow-lg active:scale-90 transition-transform">
+<span class="material-symbols-outlined fill-icon">call</span>
+</button>
+</div>
+<!-- Contact Card: Meera Bai -->
+<div class="flex items-center justify-between p-4 bg-white dark:bg-slate-800/50 rounded-lg shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary font-bold text-lg">M</div>
+<div>
+<p class="font-bold text-slate-900 dark:text-white">Meera Bai</p>
+<p class="text-sm text-slate-500">ASHA Worker</p>
+</div>
+</div>
+<button class="w-14 h-14 rounded-full bg-primary text-white flex items-center justify-center shadow-lg active:scale-90 transition-transform">
+<span class="material-symbols-outlined fill-icon">call</span>
+</button>
+</div>
+<!-- Contact Card: PHC Nawapara -->
+<div class="flex items-center justify-between p-4 bg-white dark:bg-slate-800/50 rounded-lg shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center text-blue-600 dark:text-blue-400">
+<span class="material-symbols-outlined fill-icon">local_hospital</span>
+</div>
+<div>
+<p class="font-bold text-slate-900 dark:text-white">PHC Nawapara</p>
+<p class="text-sm text-slate-500">Health Center</p>
+</div>
+</div>
+<button class="w-14 h-14 rounded-full bg-primary text-white flex items-center justify-center shadow-lg active:scale-90 transition-transform">
+<span class="material-symbols-outlined fill-icon">call</span>
+</button>
+</div>
+</div>
+<!-- GPS Status -->
+<div class="flex items-center gap-2 text-xs font-medium text-slate-400 mb-6">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
+</span>
+            GPS active • High accuracy (3m)
+        </div>
+</main>
+<!-- Footer Action Section -->
+<footer class="p-6 bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800 sticky bottom-0">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-5 rounded-full flex items-center justify-center gap-3 shadow-xl active:scale-95 transition-all text-lg">
+<span class="material-symbols-outlined">location_on</span>
+            Send My Location Now
+        </button>
+<!-- Bottom Nav Bar Emulation -->
+<div class="flex justify-around items-center mt-6 pt-2 border-t border-slate-50 dark:border-slate-800/50">
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-bold">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<span class="text-[10px] font-bold">Health</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill-icon">emergency</span>
+<span class="text-[10px] font-bold">Emergency</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold">Profile</span>
+</a>
+</div>
+</footer>
+</body></html>

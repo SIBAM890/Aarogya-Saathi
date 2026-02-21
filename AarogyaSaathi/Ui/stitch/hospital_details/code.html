@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PHC Nawapara - Aarogya Saathi</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2d6c50",
+                        "background-light": "#f6f7f7",
+                        "background-dark": "#151d19",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 left-0 right-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+<div class="max-w-md mx-auto flex items-center justify-between px-4 h-16">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold text-primary">PHC Nawapara</h1>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary">share</span>
+</button>
+</div>
+</nav>
+<main class="max-w-md mx-auto pt-16 pb-24">
+<!-- Hero Image Section -->
+<div class="relative px-4 pt-4">
+<div class="w-full aspect-[4/3] rounded-xl overflow-hidden shadow-lg bg-primary/10">
+<img alt="PHC Nawapara Exterior" class="w-full h-full object-cover" data-alt="Modern green hospital building with clean glass entrance" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMOiGN0aCWj2GgzduDmRGSgV_VS81qcj9YOb7Q5hAzzn1JeInmncgGHAJ2OYyxGgUu8Aj33yNaEGR_JbJ9q64zPFGdddQ24zG1xiDI-L7BwyV4ei4U5Vkk4UiTZmur6-KRUdp3RpFKZ7N3gk_NpPArr0Ey2U3KaPV4JfiTPK-yq6JVmmZqMrKNf5rA5wmBRWubBQpOX-2ZJlTzgrqjnZlEuJNVnvDHLLQfgeSnZU0ws0qk2gHMxdxJeH-3i0WfBsKHhNldrqsC5uK5"/>
+</div>
+<!-- Status Floating Badge -->
+<div class="absolute bottom-8 left-8 flex items-center gap-2 bg-white dark:bg-slate-800 px-4 py-2 rounded-full shadow-md border border-primary/20">
+<span class="relative flex h-3 w-3">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+<span class="relative inline-flex rounded-full h-3 w-3 bg-green-500"></span>
+</span>
+<span class="text-sm font-bold text-primary">Open Now</span>
+</div>
+</div>
+<!-- Header Info -->
+<section class="px-6 pt-6">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary text-sm">verified</span>
+<span class="text-xs font-semibold text-primary uppercase tracking-wider">Verified Facility</span>
+</div>
+<h2 class="text-3xl font-bold mb-2">PHC Nawapara</h2>
+<div class="flex items-center gap-4 text-slate-500 dark:text-slate-400">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<span class="text-sm">2.4 km away</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-yellow-500">star</span>
+<span class="text-sm font-medium">4.8 (120+ reviews)</span>
+</div>
+</div>
+</section>
+<!-- Quick Action Buttons -->
+<section class="px-6 py-8 flex gap-4">
+<button class="flex-1 bg-primary text-white h-14 rounded-full flex items-center justify-center gap-2 font-bold shadow-lg shadow-primary/20 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">call</span>
+                Call Now
+            </button>
+<button class="flex-1 border-2 border-primary text-primary h-14 rounded-full flex items-center justify-center gap-2 font-bold active:scale-95 transition-transform">
+<span class="material-symbols-outlined">directions</span>
+                Directions
+            </button>
+</section>
+<!-- Doctor on Duty Section -->
+<section class="px-6 mb-8">
+<h3 class="text-xl font-bold mb-4">Doctor on Duty</h3>
+<div class="bg-primary/5 dark:bg-primary/10 p-4 rounded-xl border border-primary/20 flex items-center gap-4">
+<div class="w-16 h-16 rounded-full overflow-hidden border-2 border-primary/30">
+<img alt="Doctor Portrait" class="w-full h-full object-cover" data-alt="Professional smiling male doctor in clinical white coat" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZo3TlcoPopwC1x7CvA3wk-v2U5r4cig-2GIC8K9aDZlliodyjP1fzY1rVUmrN-efmx9c0ai7nJ4l1ayi6UuEyxY0oNMujUmIrZ8u-0jKtlzPEXCjkznbMth6FTtaXpRkVcVeE6esMEkyRadVnSRMip4MGNwLcDqGVaNs7nuaZKbcurOLZVlhfqwpiboEblZ5MkNC6z1DERbkQnKOg5jxSdjp31JDpTumgVn11xValUshQNaChYLL0t6STiPrPhVQMKr8gxFN9ngL8"/>
+</div>
+<div class="flex-1">
+<div class="flex items-center gap-2">
+<p class="font-bold text-lg">Dr. Sameer Verma</p>
+<span class="bg-primary/20 text-primary text-[10px] px-2 py-0.5 rounded-full font-bold uppercase">Live</span>
+</div>
+<p class="text-slate-600 dark:text-slate-300 text-sm">General Physician • 12 yrs exp</p>
+<p class="text-primary text-xs font-medium mt-1">Available until 8:00 PM</p>
+</div>
+<span class="material-symbols-outlined text-primary/40">chevron_right</span>
+</div>
+</section>
+<!-- Services Section -->
+<section class="px-6 mb-8">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-xl font-bold">Available Services</h3>
+<button class="text-primary text-sm font-bold">See all</button>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="p-4 bg-white dark:bg-slate-800 rounded-xl border border-slate-100 dark:border-slate-700 flex flex-col items-start gap-3 shadow-sm">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">stethoscope</span>
+</div>
+<p class="font-bold text-sm">General Checkup</p>
+</div>
+<div class="p-4 bg-white dark:bg-slate-800 rounded-xl border border-slate-100 dark:border-slate-700 flex flex-col items-start gap-3 shadow-sm">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">child_care</span>
+</div>
+<p class="font-bold text-sm">Vaccination</p>
+</div>
+<div class="p-4 bg-white dark:bg-slate-800 rounded-xl border border-slate-100 dark:border-slate-700 flex flex-col items-start gap-3 shadow-sm">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">pregnant_woman</span>
+</div>
+<p class="font-bold text-sm">Maternity</p>
+</div>
+<div class="p-4 bg-white dark:bg-slate-800 rounded-xl border border-slate-100 dark:border-slate-700 flex flex-col items-start gap-3 shadow-sm">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">emergency</span>
+</div>
+<p class="font-bold text-sm">Emergency Care</p>
+</div>
+</div>
+</section>
+<!-- Facilities & Hours -->
+<section class="px-6 mb-8">
+<h3 class="text-xl font-bold mb-4">About Facility</h3>
+<div class="space-y-4">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-slate-400">schedule</span>
+<div>
+<p class="font-bold text-sm">Operational Hours</p>
+<p class="text-slate-500 text-sm">Mon - Sat: 08:00 AM - 10:00 PM</p>
+<p class="text-slate-500 text-sm">Sun: 09:00 AM - 02:00 PM</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-slate-400">home_health</span>
+<div>
+<p class="font-bold text-sm">Pharmacy</p>
+<p class="text-slate-500 text-sm">In-house pharmacy available 24/7</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Location Preview -->
+<section class="px-6 mb-12">
+<h3 class="text-xl font-bold mb-4">Location</h3>
+<div class="w-full h-40 rounded-xl overflow-hidden relative shadow-sm border border-slate-200 dark:border-slate-700">
+<img alt="Map Location" class="w-full h-full object-cover" data-alt="Map showing hospital location in green park area" data-location="Nawapara, Chhattisgarh" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNB69sssgVR-a1nTVk5kwdJgcft-Z4JenBbeP5Tz5lR4fNzmCUIb-HroF3BdvjZkaoovi1vT6AO0NRE4C8qfNKAs_JTeme71LBxg9N1gQYLogxuACo1uWGti6PwrIBRdwLrTrH2zMpI4aGmwS2pPCWAabWGsvVpQYOr0kgQFdgoN2GvJHBZkAn0oMlUHiuEn8Mkc_nlARpBx9umnJlSKXiyyZy80CZsyZgApHxxqamcBdDmQa7MiJx1-1G_Xq_DV0JY5waO2l0lA5t"/>
+<div class="absolute inset-0 bg-primary/10 flex items-center justify-center">
+<div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center text-white shadow-xl animate-bounce">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+</div>
+</div>
+<p class="mt-3 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                Main Road, Near Green Square, Nawapara, Raipur, Chhattisgarh 493881
+            </p>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 z-50 bg-white/90 dark:bg-background-dark/90 backdrop-blur-md border-t border-slate-200 dark:border-slate-800">
+<div class="max-w-md mx-auto flex items-center justify-around h-20 px-4">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined font-variation-fill-1">home</span>
+<span class="text-[10px] font-bold">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+<span class="text-[10px] font-bold">Bookings</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">description</span>
+<span class="text-[10px] font-bold">Records</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold">Profile</span>
+</a>
+</div>
+</nav>
+<style>
+        .font-variation-fill-1 {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</body></html>

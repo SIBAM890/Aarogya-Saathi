@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Doctor Profile - Aarogya Saathi</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2d6c50",
+                        "background-light": "#f6f7f7",
+                        "background-dark": "#151d19",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .fill-1 {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex min-h-screen flex-col overflow-x-hidden">
+<!-- Header Nav -->
+<div class="sticky top-0 z-50 flex items-center bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md p-4 justify-between border-b border-primary/10">
+<div class="text-primary flex size-10 shrink-0 items-center justify-center rounded-full bg-primary/10 cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-tight flex-1 text-center">Doctor Profile</h2>
+<div class="flex w-10 items-center justify-end">
+<button class="flex size-10 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+</div>
+<!-- Main Content -->
+<div class="flex flex-col gap-6 p-4 pb-32">
+<!-- Profile Hero Section -->
+<div class="flex flex-col items-center gap-4 py-4">
+<div class="relative group">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-40 w-40 border-4 border-white dark:border-slate-800 shadow-xl" data-alt="Friendly smiling male doctor in a white coat" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCSFg93JBqv1-jfx23_8UIDVU6NlFijavY3--DdN_a5PW1uoEJkGVNFAkvs5878Y3P9lFryAbJpnUpWbOQglwqu5hdBzm6S41-zoNn8UoFIelUMH-zthA34mXOJJv5PPGokSieYU4GqHYw1e-GOWyTav5X2KSXKvg6aWeOAfg8WMrx2wtF2Zf2d1sOgWC6SjBdfTrcUemMoi2yNugyyx-P9PoIupewkgAg9GkfpEENApy4_Br2PRqTm7SWgmwsxlmziLXCEWyWjrPza");'>
+</div>
+<div class="absolute bottom-2 right-2 bg-primary text-white rounded-full p-1.5 border-2 border-white dark:border-slate-800 flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-sm fill-1">verified</span>
+</div>
+</div>
+<div class="flex flex-col items-center text-center gap-1">
+<h1 class="text-3xl font-extrabold tracking-tight">Dr. Sameer Verma</h1>
+<div class="flex items-center gap-2">
+<span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-bold uppercase tracking-wider">General Physician</span>
+<span class="text-slate-500 dark:text-slate-400 font-medium">• 12 years exp</span>
+</div>
+<div class="mt-2 flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-800">
+<span class="relative flex h-2.5 w-2.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+</span>
+<span class="text-xs font-bold uppercase tracking-widest">Live Availability</span>
+</div>
+</div>
+</div>
+<!-- Stats Grid -->
+<div class="grid grid-cols-3 gap-3">
+<div class="flex flex-col items-center justify-center gap-1 rounded-xl p-4 bg-white dark:bg-slate-800/50 border border-primary/5 shadow-sm">
+<span class="material-symbols-outlined text-primary mb-1">group</span>
+<p class="text-2xl font-bold">500+</p>
+<p class="text-[10px] uppercase font-bold text-slate-400">Patients</p>
+</div>
+<div class="flex flex-col items-center justify-center gap-1 rounded-xl p-4 bg-white dark:bg-slate-800/50 border border-primary/5 shadow-sm">
+<span class="material-symbols-outlined text-primary mb-1">star</span>
+<p class="text-2xl font-bold">4.8</p>
+<p class="text-[10px] uppercase font-bold text-slate-400">Rating</p>
+</div>
+<div class="flex flex-col items-center justify-center gap-1 rounded-xl p-4 bg-white dark:bg-slate-800/50 border border-primary/5 shadow-sm">
+<span class="material-symbols-outlined text-primary mb-1">calendar_today</span>
+<p class="text-2xl font-bold">12+</p>
+<p class="text-[10px] uppercase font-bold text-slate-400">Years Exp</p>
+</div>
+</div>
+<!-- About Section -->
+<div class="flex flex-col gap-3">
+<h3 class="text-xl font-bold text-primary">About</h3>
+<p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                    Dr. Sameer Verma is a highly experienced General Physician specializing in internal medicine and preventive care. He is dedicated to providing compassionate healthcare and focusing on long-term patient wellness.
+                </p>
+</div>
+<!-- Patient Stories Section -->
+<div class="flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<h3 class="text-xl font-bold text-primary">Patient Stories</h3>
+<a class="text-sm font-bold text-primary/70" href="#">View all</a>
+</div>
+<div class="flex gap-4 overflow-x-auto pb-4 no-scrollbar -mx-4 px-4">
+<!-- Story 1 -->
+<div class="min-w-[280px] bg-white dark:bg-slate-800/50 rounded-lg p-5 border border-primary/5 shadow-sm">
+<div class="flex items-center gap-1 mb-2">
+<span class="material-symbols-outlined text-yellow-500 fill-1 text-sm">star</span>
+<span class="material-symbols-outlined text-yellow-500 fill-1 text-sm">star</span>
+<span class="material-symbols-outlined text-yellow-500 fill-1 text-sm">star</span>
+<span class="material-symbols-outlined text-yellow-500 fill-1 text-sm">star</span>
+<span class="material-symbols-outlined text-yellow-500 fill-1 text-sm">star</span>
+</div>
+<p class="text-sm italic text-slate-600 dark:text-slate-300 mb-3">"Dr. Sameer is very patient and explained everything clearly. Highly recommend!"</p>
+<div class="flex items-center gap-3">
+<div class="size-8 rounded-full bg-primary/20 flex items-center justify-center text-xs font-bold text-primary">RK</div>
+<span class="text-xs font-bold text-slate-500">Rahul Kapoor</span>
+</div>
+</div>
+<!-- Story 2 -->
+<div class="min-w-[280px] bg-white dark:bg-slate-800/50 rounded-lg p-5 border border-primary/5 shadow-sm">
+<div class="flex items-center gap-1 mb-2">
+<span class="material-symbols-outlined text-yellow-500 fill-1 text-sm">star</span>
+<span class="material-symbols-outlined text-yellow-500 fill-1 text-sm">star</span>
+<span class="material-symbols-outlined text-yellow-500 fill-1 text-sm">star</span>
+<span class="material-symbols-outlined text-yellow-500 fill-1 text-sm">star</span>
+<span class="material-symbols-outlined text-yellow-500 fill-1 text-sm">star</span>
+</div>
+<p class="text-sm italic text-slate-600 dark:text-slate-300 mb-3">"The best general physician in the city. Very approachable and professional."</p>
+<div class="flex items-center gap-3">
+<div class="size-8 rounded-full bg-primary/20 flex items-center justify-center text-xs font-bold text-primary">MS</div>
+<span class="text-xs font-bold text-slate-500">Meera Sharma</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Floating Footer Action Bar -->
+<div class="fixed bottom-0 w-full bg-white dark:bg-slate-900 border-t border-primary/10 p-4 px-6 flex gap-4 items-center shadow-[0_-8px_30px_rgb(0,0,0,0.04)] z-50">
+<button class="flex-1 flex items-center justify-center gap-2 rounded-full h-14 bg-primary/10 text-primary font-bold hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined">call</span>
+<span>Call Now</span>
+</button>
+<button class="flex-[1.5] flex items-center justify-center gap-2 rounded-full h-14 bg-primary text-white font-bold shadow-lg shadow-primary/30 hover:bg-primary/90 transition-transform active:scale-95">
+<span class="material-symbols-outlined">calendar_month</span>
+<span>Book Appointment</span>
+</button>
+</div>
+<!-- Bottom Tab Bar (Navigation) - Just for UI Context -->
+<div class="fixed bottom-24 left-1/2 -translate-x-1/2 w-[90%] bg-white dark:bg-slate-800/90 backdrop-blur rounded-full shadow-2xl border border-primary/10 flex items-center justify-around py-2 px-4 z-40">
+<a class="flex flex-col items-center gap-0.5 text-primary" href="#">
+<span class="material-symbols-outlined fill-1">home</span>
+<span class="text-[10px] font-bold">Home</span>
+</a>
+<a class="flex flex-col items-center gap-0.5 text-slate-400" href="#">
+<span class="material-symbols-outlined">stethoscope</span>
+<span class="text-[10px] font-bold">Consult</span>
+</a>
+<a class="flex flex-col items-center gap-0.5 text-slate-400" href="#">
+<span class="material-symbols-outlined">description</span>
+<span class="text-[10px] font-bold">Records</span>
+</a>
+<a class="flex flex-col items-center gap-0.5 text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold">Profile</span>
+</a>
+</div>
+</div>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</body></html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aarogya Saathi - Document Scanner</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2d6c50",
+                        "background-light": "#f6f7f7",
+                        "background-dark": "#151d19",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        @keyframes scan {
+            0% { top: 0%; opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { top: 100%; opacity: 0; }
+        }
+        .scan-line {
+            position: absolute;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, transparent, #2d6c50, transparent);
+            box-shadow: 0 0 15px #2d6c50;
+            animation: scan 3s ease-in-out infinite;
+            z-index: 20;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 overflow-hidden">
+<!-- Camera Viewport Container -->
+<div class="relative flex h-screen w-full flex-col bg-black overflow-hidden">
+<!-- Live Camera Background Mock -->
+<div class="absolute inset-0 z-0">
+<img alt="Blurred medical document on a wooden table" class="h-full w-full object-cover opacity-60" data-alt="Blurred medical prescription document on a table surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAh8NsEjVONYAIcTbncgJEx2B461F6b7qvX04cpreYKaZF4nGy-LiC3qZ3nKgGaV19xdYEPcDLLVfQ4soly6blpIS2RUAX0RlEN4hyx0E9GKhZolt799nXo-sop0Qo8yQAIYyt_COQJ2_ochy9-4CDh2rUnYHgYjftkHAit5ZoB1ciIiOuDBMO7Aot81GxdHok_T_OzrWMrapgYJKqnYn3d-qOLTn5Kiho7MeCP1SQp5jRCzwhk_8P9lnGDQVDI2L5h3b5JZD48LHg3"/>
+</div>
+<!-- Dark Overlay Layers (Top, Bottom, Sides) -->
+<div class="absolute inset-0 z-10 flex flex-col">
+<!-- Top Overlay -->
+<div class="h-24 bg-black/50 flex items-center justify-between px-6">
+<button class="flex items-center justify-center size-10 rounded-full bg-white/10 text-white backdrop-blur-md">
+<span class="material-symbols-outlined">close</span>
+</button>
+<h1 class="text-white font-semibold text-lg">Aarogya Saathi Scan</h1>
+<button class="flex items-center justify-center size-10 rounded-full bg-white/10 text-white backdrop-blur-md">
+<span class="material-symbols-outlined">flash_on</span>
+</button>
+</div>
+<!-- Middle Viewport with Transparent Hole -->
+<div class="flex-1 flex">
+<div class="flex-1 bg-black/50"></div>
+<!-- Scanning Frame -->
+<div class="relative w-[85%] max-w-[400px] aspect-[1/1.4] border-2 border-primary/50 rounded-xl overflow-hidden self-center mx-auto shadow-[0_0_0_1000px_rgba(0,0,0,0.5)]">
+<!-- Corner Brackets -->
+<div class="absolute top-0 left-0 size-8 border-t-4 border-l-4 border-primary rounded-tl-xl"></div>
+<div class="absolute top-0 right-0 size-8 border-t-4 border-r-4 border-primary rounded-tr-xl"></div>
+<div class="absolute bottom-0 left-0 size-8 border-b-4 border-l-4 border-primary rounded-bl-xl"></div>
+<div class="absolute bottom-0 right-0 size-8 border-b-4 border-r-4 border-primary rounded-br-xl"></div>
+<!-- Scanning Animation Line -->
+<div class="scan-line"></div>
+</div>
+<div class="flex-1 bg-black/50"></div>
+</div>
+<!-- Bottom Control Area -->
+<div class="h-64 bg-black/50 flex flex-col items-center justify-between pb-10 pt-4">
+<!-- Hint Text -->
+<div class="text-center px-4">
+<p class="text-white text-lg font-medium">दस्तावेज़ को फ्रेम में रखें</p>
+<p class="text-white/70 text-sm">Place document in frame</p>
+</div>
+<!-- Shutter Controls -->
+<div class="flex items-center justify-evenly w-full px-8">
+<!-- Gallery Preview -->
+<button class="size-12 rounded-lg border-2 border-white/20 overflow-hidden bg-slate-800">
+<img alt="Previous scan thumbnail" class="h-full w-full object-cover" data-alt="Thumbnail of previously scanned document" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyNdFiArp7QLnQoZGGwWZf6VJNUXn_q7pquPZMMl9BXC2yVbn2R6EkJty23P0Eh1TJman6Ki1DriL9Mpr31qNQRAhHwg3GJV5VURQ2iAiuHINSqYmLSWku0iv2ZBYLmBhMHbh0RKrzkCj3g3hhTR9hKKp-YutB24XA4SYqvuFgu2M8XoP3VumTQ9IvltN2L1Udc3HgOGYPRoYPqXzUWa8BxiUR5UXAIf0DqBx7pyzjLI9BkqCVdqLNYK9FgWZJ06cyUijDRxWIeDax"/>
+</button>
+<!-- Large Shutter Button -->
+<button class="group relative flex items-center justify-center size-20 rounded-full border-4 border-primary/40 p-1 bg-transparent">
+<div class="size-full rounded-full bg-white group-active:scale-95 transition-transform flex items-center justify-center">
+<div class="size-4 rounded-full bg-primary/20"></div>
+</div>
+</button>
+<!-- Auto/Manual Toggle -->
+<button class="flex flex-col items-center gap-1 text-white/80">
+<div class="size-10 rounded-full bg-white/10 flex items-center justify-center backdrop-blur-md">
+<span class="material-symbols-outlined text-xl">auto_fix_high</span>
+</div>
+<span class="text-[10px] font-bold uppercase tracking-wider">Auto</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Nav Bar (From Components) -->
+<div class="fixed bottom-0 w-full z-50">
+<div class="flex gap-2 border-t border-primary/10 bg-white/95 dark:bg-background-dark/95 backdrop-blur-xl px-4 pb-6 pt-3 shadow-2xl">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">history</span>
+</div>
+<span class="text-[10px] font-medium">History</span>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 rounded-full text-primary" href="#">
+<div class="flex h-10 w-10 items-center justify-center bg-primary/10 rounded-full">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">camera</span>
+</div>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">settings</span>
+</div>
+<span class="text-[10px] font-medium">Settings</span>
+</a>
+</div>
+</div>
+<!-- Scanning Progress Indicator (Top Float) -->
+<div class="fixed top-28 left-1/2 -translate-x-1/2 z-30 w-[80%] max-w-xs transition-opacity">
+<div class="bg-primary/90 backdrop-blur-md rounded-full px-4 py-2 flex items-center gap-3 border border-white/20">
+<div class="size-2 bg-white rounded-full animate-pulse"></div>
+<p class="text-white text-xs font-semibold tracking-wide flex-1">Searching for edges...</p>
+<span class="text-white/80 text-[10px] font-bold uppercase">72%</span>
+</div>
+<div class="mt-2 h-1 w-full bg-white/20 rounded-full overflow-hidden">
+<div class="h-full bg-white rounded-full transition-all duration-500" style="width: 72%;"></div>
+</div>
+</div>
+</body></html>

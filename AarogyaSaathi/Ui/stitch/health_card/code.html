@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aarogya Saathi - Health Card</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2d6c50",
+                        "background-light": "#f6f7f7",
+                        "background-dark": "#151d19",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .qr-gradient {
+            background: linear-gradient(135deg, #ffffff 0%, #f0fdf4 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Header -->
+<header class="flex items-center justify-between px-6 py-4 bg-background-light dark:bg-background-dark sticky top-0 z-10">
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold text-primary tracking-tight">Health Card</h1>
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary">share</span>
+</button>
+</header>
+<main class="flex-1 px-4 pb-24">
+<!-- Main Health Card Container -->
+<div class="max-w-md mx-auto">
+<!-- The Card -->
+<div class="bg-white dark:bg-slate-800 rounded-xl shadow-xl shadow-primary/5 border border-primary/5 overflow-hidden mb-8">
+<!-- Top Section with Profile & QR -->
+<div class="p-6 flex flex-col items-center">
+<div class="relative mb-4">
+<div class="w-24 h-24 rounded-full overflow-hidden border-4 border-primary/10">
+<img alt="Sunita Devi Profile" class="w-full h-full object-cover" data-alt="Portrait of a smiling woman in a professional setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuACi-TE4BV7z0ehGXPTrMenNZfVu70EECzt3RXsfKdd8i2NDVjGG_lzUlHs7Lpd1B9dVcNZxZpTMwZfqe06EF-pG2vH4AmXad3AghRDdT5ao2ylX2pP6Vale9oyB8kqfrRQyZDkbqCQvWpGAJsm_sRtsESj7TSNQUDaq7uiAcaYrwt0uUJykvVb_WX76u_6kiuVDv5_VjEdXUhCxtLigK6XgdBPc9IdX0ocQjPzsclsgNFFcR3tHoLRjcAc8UICooBchVKeCylF8E"/>
+</div>
+<div class="absolute bottom-0 right-0 bg-primary text-white p-1 rounded-full border-2 border-white dark:border-slate-800 flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px] font-bold">verified</span>
+</div>
+</div>
+<h2 class="text-2xl font-extrabold text-slate-900 dark:text-white mb-1">Sunita Devi</h2>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium mb-3">ABHA ID: 12-3456-7890-1234</p>
+<div class="flex items-center gap-2 mb-6">
+<span class="bg-primary/10 text-primary text-xs font-bold px-3 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">check_circle</span>
+                            ABHA Linked
+                        </span>
+</div>
+<!-- QR Code Section -->
+<div class="qr-gradient p-4 rounded-xl border-2 border-primary/10 mb-6 group cursor-pointer hover:border-primary/30 transition-all">
+<img alt="Health ID QR Code" class="w-32 h-32 opacity-90 group-hover:opacity-100 transition-opacity" data-alt="Modern clean QR code for digital health verification" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBw698k7tvoT6IjRusVASV1cHJMDokJWapBJGActE3woFVFV_PzJVC1B-3e0hmwh5nMqwtDVWP4IvNH5lAYqBBW_3q0emyqDfyURxaSezQCaZksJ5AxoFKnRbmLBgSOeQQbKX1CsAz2ppsqct5Ho_Lg25ZQ6r-ZlqP8Is8bI4_8OnO1Jxje9BFBTfOAFMmX04oMxs4NFx-XGAppt4TEoC7Z1gK3utJ6AUDr-8wD1dtCQC9hHchP6djib-Ap94ClgmdKufSQWbzQROWp"/>
+<p class="text-[10px] text-center mt-2 text-primary/60 font-bold uppercase tracking-widest">Scan for Check-in</p>
+</div>
+<!-- Grid Info -->
+<div class="w-full grid grid-cols-2 gap-4 border-t border-slate-100 dark:border-slate-700 pt-6">
+<div class="text-center border-r border-slate-100 dark:border-slate-700">
+<p class="text-xs text-slate-400 dark:text-slate-500 font-semibold uppercase tracking-wider mb-1">Age</p>
+<p class="text-lg font-bold text-slate-800 dark:text-slate-200">34 Years</p>
+</div>
+<div class="text-center">
+<p class="text-xs text-slate-400 dark:text-slate-500 font-semibold uppercase tracking-wider mb-1">Blood Group</p>
+<p class="text-lg font-bold text-primary">B+</p>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="bg-primary/5 p-4 flex gap-3">
+<button class="flex-1 bg-white dark:bg-slate-700 text-primary border border-primary/20 py-3 rounded-full text-sm font-bold flex items-center justify-center gap-2 shadow-sm hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-sm">download</span>
+                        Download
+                    </button>
+<button class="flex-1 bg-primary text-white py-3 rounded-full text-sm font-bold flex items-center justify-center gap-2 shadow-md hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined text-sm">qr_code_2</span>
+                        Share QR
+                    </button>
+</div>
+</div>
+<!-- Visit History Section -->
+<div class="mb-6">
+<div class="flex items-center justify-between mb-4 px-2">
+<h3 class="text-lg font-bold text-slate-800 dark:text-slate-200">Recent Visits</h3>
+<button class="text-primary text-sm font-bold">View All</button>
+</div>
+<div class="space-y-3">
+<!-- History Item 1 -->
+<div class="bg-white dark:bg-slate-800 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700 flex items-center justify-between group cursor-pointer hover:border-primary/30 transition-all">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-blue-50 dark:bg-blue-900/20 flex items-center justify-center text-blue-600">
+<span class="material-symbols-outlined">medical_services</span>
+</div>
+<div>
+<h4 class="font-bold text-slate-800 dark:text-slate-200">Dizziness</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400">12 Oct 2023 • Apollo Clinic</p>
+</div>
+</div>
+<span class="bg-orange-100 dark:bg-orange-900/30 text-orange-700 dark:text-orange-400 text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-tight">Follow-up</span>
+</div>
+<!-- History Item 2 -->
+<div class="bg-white dark:bg-slate-800 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700 flex items-center justify-between group cursor-pointer hover:border-primary/30 transition-all">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-red-50 dark:bg-red-900/20 flex items-center justify-center text-red-600">
+<span class="material-symbols-outlined">thermometer</span>
+</div>
+<div>
+<h4 class="font-bold text-slate-800 dark:text-slate-200">Viral Fever</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400">05 Oct 2023 • General OPD</p>
+</div>
+</div>
+<span class="bg-primary/10 text-primary dark:text-primary text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-tight">Completed</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800 px-6 py-3 flex items-center justify-between z-20">
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-bold uppercase">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">badge</span>
+<span class="text-[10px] font-bold uppercase">Card</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">description</span>
+<span class="text-[10px] font-bold uppercase">Records</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold uppercase">Profile</span>
+</a>
+</nav>
+</body></html>
